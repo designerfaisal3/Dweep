@@ -1,0 +1,15 @@
+# Changelog
+
+## 1.0.0 (2026-12-19)
+
+First public release.
+
+- Dynamic Island–style panel over the MacBook notch, opened by hover
+- Liquid Glass panel on macOS 26+, frosted blur on older systems, classic black option
+- Now Playing for Spotify, Apple Music and YouTube in Chrome, with controls
+- On-device prayer times from the Mac's location, with a 10-minute heads-up
+- Countdown to the next calendar event
+- CPU, memory and battery rings, with low-battery and charger alerts
+- File shelf, clipboard history (last 100), quick note
+- Keep awake switch, camera and microphone alerts
+- Hide menu bar icons behind the notch

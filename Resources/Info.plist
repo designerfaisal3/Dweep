@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key><string>Dweep</string>
+	<key>CFBundleDisplayName</key><string>Dweep</string>
+	<key>CFBundleIdentifier</key><string>com.idievo.dweep</string>
+	<key>CFBundleExecutable</key><string>Dweep</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSHumanReadableCopyright</key><string>Copyright © 2026 Idievo Inc. Built by Foyzul I. MIT License.</string>
+	<key>NSAppleEventsUsageDescription</key><string>Dweep reads what is playing in Spotify, Music and YouTube in Chrome so it can show and control it in the notch.</string>
+	<key>NSLocationUsageDescription</key><string>Dweep uses your location to calculate prayer times on your Mac. It never leaves your device.</string>
+	<key>NSLocationWhenInUseUsageDescription</key><string>Dweep uses your location to calculate prayer times on your Mac. It never leaves your device.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key><string>Dweep shows a countdown to your next calendar event in the notch.</string>
+	<key>NSCalendarsUsageDescription</key><string>Dweep shows a countdown to your next calendar event in the notch.</string>
+</dict>
+</plist>
