@@ -329,9 +329,9 @@ struct HomeTab: View {
                 PrayerGlance(m: m)
                 EventGlance(m: m)
             }
-            .frame(width: 176)
+            .frame(width: 172)
             SystemRings(m: m)
-                .frame(width: 84)
+                .frame(width: 96)
         }
     }
 }
@@ -562,6 +562,7 @@ struct RingStat: View {
             VStack(alignment: .leading, spacing: 0) {
                 Text(text).font(DS.font(11, .semibold).monospacedDigit())
                 Text(label).font(DS.font(9)).foregroundStyle(DS.tertiary)
+                    .lineLimit(1).fixedSize()
             }
         }
     }
@@ -698,6 +699,7 @@ struct NoteTab: View {
                 TextEditor(text: Binding(get: { m.note }, set: { m.note = $0 }))
                     .font(DS.font(14))
                     .scrollContentBackground(.hidden)
+                    .scrollIndicators(.never)
                     .padding(.horizontal, 12)
                     .padding(.vertical, 10)
             }

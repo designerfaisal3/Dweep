@@ -12,6 +12,8 @@
 
 <p align="center"><i>Dweep</i> (দ্বীপ) means “island” in Bangla.</p>
 
+<p align="center"><img src="docs/home.png" alt="Dweep open over the MacBook notch, showing Now Playing, the next prayer, the next event and system rings in a Liquid Glass panel" width="820"></p>
+
 ---
 
 Dweep turns the black notch on your MacBook into a Dynamic Island–style panel. Hover
@@ -40,6 +42,12 @@ calls. Everything stays on your Mac.
 When something is live (music, camera, mic, keep awake), the notch grows small wings
 to show it, and alerts slide out on both sides of the camera, the way the Dynamic Island
 does on iPhone.
+
+<p align="center"><img src="docs/live.png" alt="Closed notch with small wings showing artwork and a playing waveform" width="820"></p>
+
+| Shelf | Note |
+|---|---|
+| <img src="docs/shelf.png" alt="Shelf tab with a drop zone for files" width="400"> | <img src="docs/note.png" alt="Quick note tab" width="400"> |
 
 ## Install
 

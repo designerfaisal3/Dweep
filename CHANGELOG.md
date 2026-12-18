@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 (2026-12-19)
+
+- Fix the battery ring label wrapping ("Charging")
+- Hide the scrollbar in an empty quick note
+- README screenshots
+
 ## 1.0.0 (2026-12-19)
 
 First public release.
