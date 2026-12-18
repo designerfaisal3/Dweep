@@ -15,7 +15,7 @@ The app builds with Swift Package Manager and needs macOS 14 or later.
 ## Guidelines
 
 - Keep it native: Swift, SwiftUI and AppKit only, no web views.
-- Keep it private: no network calls and no analytics. Data stays on the Mac.
+- Keep it private: no accounts, analytics or servers. User data stays on the Mac.
 - Ask only for the permissions a feature needs, and explain them in `Resources/Info.plist`.
 - Match Apple's look: SF Rounded type, continuous corners, spring animations.
 - Avoid SwiftUI's `@State` and other macro-based property wrappers, so the app still

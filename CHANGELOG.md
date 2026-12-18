@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 (2026-12-19)
+
+- Clearer Location permission text
+- README: requirements, privacy details and accuracy fixes
+
 ## 1.0.1 (2026-12-19)
 
 - Fix the battery ring label wrapping ("Charging")
