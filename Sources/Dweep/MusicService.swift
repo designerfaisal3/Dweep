@@ -10,6 +10,7 @@ struct Track: Equatable {
     var duration: Double
     var elapsed: Double
     var playing: Bool
+    var artworkKey: String? = nil   // YouTube video id, used to fetch its thumbnail
     var stamp = Date()
 
     /// Elapsed time right now, moving forward while playing.
@@ -136,7 +137,7 @@ final class MusicService: ObservableObject {
             try
               set p to execute t javascript "(function(){var v=document.querySelector('video');return v?(v.paused?'paused':'playing')+'|'+v.duration+'|'+v.currentTime:''})()"
             end try
-            return (title of t) & linefeed & p
+            return (title of t) & linefeed & p & linefeed & u
             """
         }
         return """
@@ -184,8 +185,12 @@ final class MusicService: ObservableObject {
                 playing = f[0] == "playing"
                 if f.count == 3 { duration = number(f[1]); elapsed = number(f[2]) }
             }
+            var videoID: String?
+            if parts.count > 2, let comps = URLComponents(string: parts[2]) {
+                videoID = comps.queryItems?.first(where: { $0.name == "v" })?.value
+            }
             let y = Track(title: title, artist: "", source: "YouTube", duration: duration.isFinite ? duration : 0,
-                          elapsed: elapsed, playing: playing)
+                          elapsed: elapsed, playing: playing, artworkKey: videoID)
             if t == nil || y.playing { t = y }
         }
         DispatchQueue.main.async { self.apply(t, artData: nil) }
@@ -196,6 +201,30 @@ final class MusicService: ObservableObject {
         track = t
         if changed { artwork = artData.flatMap { NSImage(data: $0) } }
         else if artwork == nil, let artData { artwork = NSImage(data: artData) }
+        if artwork == nil, let key = t?.artworkKey { loadThumbnail(key) }
         if changed, let t, t.playing { onTrackChange?(t) }
+    }
+
+    // MARK: YouTube thumbnails (main thread)
+
+    private var thumbnails: [String: NSImage] = [:]
+    private var loading = Set<String>()
+
+    private func loadThumbnail(_ id: String) {
+        if let img = thumbnails[id] { artwork = img; return }
+        guard !loading.contains(id),
+              id.range(of: "^[A-Za-z0-9_-]{6,20}$", options: .regularExpression) != nil,
+              let url = URL(string: "https://i.ytimg.com/vi/\(id)/mqdefault.jpg") else { return }
+        loading.insert(id)
+        URLSession.shared.dataTask(with: url) { [weak self] data, _, _ in
+            let img = data.flatMap { NSImage(data: $0) }
+            DispatchQueue.main.async {
+                guard let self else { return }
+                self.loading.remove(id)
+                guard let img else { return }
+                self.thumbnails[id] = img
+                if self.track?.artworkKey == id { self.artwork = img }
+            }
+        }.resume()
     }
 }

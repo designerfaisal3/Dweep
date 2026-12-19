@@ -27,7 +27,7 @@ It is written in Swift and SwiftUI, with no Electron, no account and no analytic
 
 | | |
 |---|---|
-| **Now Playing** | Spotify, Apple Music and YouTube in Google Chrome, with artwork, progress and play, pause and skip |
+| **Now Playing** | Spotify, Apple Music and YouTube in Google Chrome, with artwork (the video thumbnail for YouTube), progress and play, pause and skip |
 | **Prayer times** | Calculated on your Mac from its location (Karachi 18°/18°, Hanafi or Shafi Asr), with an alert 10 minutes before each prayer |
 | **Up next** | A live countdown to your next calendar event in the coming 24 hours |
 | **System rings** | CPU, memory and battery as Apple Watch–style rings, with low-battery and charger alerts |
@@ -98,8 +98,12 @@ Dweep asks only for what a feature needs.
 | Automation (Spotify, Music, Google Chrome) | Reading and controlling what is playing |
 
 Your notes, clipboard history, shelf and settings are stored only on your Mac. Dweep has
-no account, no analytics and no server. The one request that leaves your Mac is the
-standard macOS lookup that turns your location into a city name for the prayer card.
+no account, no analytics and no server of its own. It makes only two kinds of network
+request:
+
+- the standard macOS lookup that turns your location into a city name for the prayer card
+- while a YouTube video is playing in Chrome, a download of that video's thumbnail from
+  YouTube's image server (`i.ytimg.com`), shown as the artwork
 
 To play and pause YouTube from the notch, turn on **View › Developer › Allow JavaScript
 from Apple Events** in Chrome. Without it, Dweep still shows the video title.

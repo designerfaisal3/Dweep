@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 (2026-12-19)
+
+- YouTube in Chrome now shows the video thumbnail as artwork, in the panel and in the closed notch
+- README: privacy section lists the thumbnail download
+
 ## 1.0.2 (2026-12-19)
 
 - Clearer Location permission text
