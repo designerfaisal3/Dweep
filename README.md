@@ -12,7 +12,8 @@
   <img src="https://img.shields.io/badge/Apple%20silicon-native-black" alt="Native on Apple silicon">
 </p>
 
-<p align="center"><img src="docs/home.png" alt="Dweep open over the MacBook notch, showing Now Playing, the next prayer, the next event and system rings in a Liquid Glass panel" width="820"></p>
+<p align="center"><img src="docs/home.png" alt="Dweep open over the MacBook notch, showing a YouTube video with its thumbnail, the next prayer, the next event and system rings in a Liquid Glass panel" width="820"><br>
+<sub>Thumbnail: <a href="https://peach.blender.org/">Big Buck Bunny</a> © Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></sub></p>
 
 Dweep is a native macOS app that turns the notch on your MacBook into an interactive
 panel, like the Dynamic Island on iPhone. Hover over the notch and it opens in Liquid
