@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-19)
+
+- With several YouTube tabs open in Chrome, Dweep now follows the visible tab of the front window first, and the controls act on that same tab
+
 ## 1.1.0 (2026-12-19)
 
 - YouTube in Chrome now shows the video thumbnail as artwork, in the panel and in the closed notch

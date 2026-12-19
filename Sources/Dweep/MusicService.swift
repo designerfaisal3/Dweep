@@ -140,8 +140,16 @@ final class MusicService: ObservableObject {
             return (title of t) & linefeed & p & linefeed & u
             """
         }
+        // Look at each window's visible tab first (front window first), then every other tab.
         return """
         tell application "Google Chrome"
+          repeat with w in windows
+            set t to active tab of w
+            set u to URL of t
+            if u contains "youtube.com/watch" or u contains "music.youtube.com" then
+              \(inner)
+            end if
+          end repeat
           repeat with w in windows
             repeat with t in tabs of w
               set u to URL of t
